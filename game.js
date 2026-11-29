@@ -518,6 +518,7 @@ function applyTexts() {
   for (const el of document.querySelectorAll('[data-t]')) el.innerHTML = t(el.dataset.t);
   $('#bLang').textContent = lang === 'ja' ? 'EN' : 'JA';
   $('#bLang').setAttribute('aria-label', lang === 'ja' ? 'English' : '日本語');
+  $('#bTop').setAttribute('aria-label', t('top'));
   $('#bFastT').textContent = S.speed > 1 ? t('normal') : t('fast');
   renderRecord(); renderTitlePic();
   if (S.view === 'vEntry') setupEntry(S.mode, true);
@@ -983,7 +984,7 @@ function confetti(sec) {
     const dt = Math.min(0.05, (now - last) / 1000) * 60; last = now;
     x.clearRect(0, 0, c.width, c.height);
     for (const p of ps) { p.x += p.vx * dt; p.y += p.vy * dt; p.r += 0.1 * dt; x.save(); x.translate(p.x, p.y); x.rotate(p.r); x.fillStyle = p.col; x.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * Math.abs(Math.cos(p.r))); x.restore() }
-    if (now - t0 < sec * 1000) requestAnimationFrame(step); else { x.clearRect(0, 0, c.width, c.height); c.hidden = true }
+    if (now - t0 < sec * 1000 && (window.scrollY || 0) < 160) requestAnimationFrame(step); else { x.clearRect(0, 0, c.width, c.height); c.hidden = true }
   };
   requestAnimationFrame(step);
 }
@@ -1050,7 +1051,6 @@ function bind() {
   on('#bFast', () => { S.speed = S.speed > 1 ? 1 : 3; $('#bFastT').textContent = S.speed > 1 ? t('normal') : t('fast') });
   on('#bSkip', () => { S.skip = true });
   on('#bPost', postX);
-  on('#bImg', saveImage);
   on('#bAgain', () => {
     if (S.mode === 'vs') { show('vEntry'); setupEntry('vs', true) }
     else { S.cup = newCup(S.me); buildRound(S.cup); show('vBracket'); renderBracket() }

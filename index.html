@@ -83,6 +83,8 @@ body.party #stage .crowd{animation:cheer .35s ease-in-out infinite alternate}
 .row{display:flex;gap:10px;width:100%}
 .row>.btn{flex:1}
 
+#bTop{position:absolute;top:max(10px,env(safe-area-inset-top));left:max(10px,env(safe-area-inset-left));z-index:40}
+#bTop svg{stroke:none}
 #corner{position:fixed;top:max(10px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));display:flex;gap:8px;z-index:40}
 .ic{width:44px;height:44px;border-radius:50%;border:0;background:rgba(11,14,44,.72);box-shadow:inset 0 0 0 1.5px rgba(251,246,234,.32);color:var(--paper);display:grid;place-items:center;cursor:pointer;font-weight:900;font-size:13px;letter-spacing:.04em}
 .ic svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -418,6 +420,7 @@ body.party #stage .crowd{animation:cheer .35s ease-in-out infinite alternate}
 
 <!-- 結果 -->
 <main class="view" id="vResult" hidden>
+  <button class="ic" id="bTop" aria-label="タイトルへ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="currentColor"/></svg></button>
   <div class="wrap" id="rWrap">
     <p class="eyebrow seq" id="rPre"></p>
     <div class="emb seq" id="rEmb"><svg class="emblem" id="rEmblem" viewBox="0 0 120 120" aria-hidden="true"></svg><span class="rstamp" id="rStamp"></span></div>
@@ -429,10 +432,8 @@ body.party #stage .crowd{animation:cheer .35s ease-in-out infinite alternate}
     <div class="seq" id="rCard" style="width:100%"></div>
     <div class="row seq">
       <button class="btn gold" id="bPost"><svg class="bi" viewBox="0 0 24 24"><path d="M5 4l14 16M19 4L5 20" stroke-width="2.6"/></svg><span data-t="post"></span></button>
-      <button class="btn" id="bImg"><svg class="bi" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M5 19h14"/></svg><span id="bImgT" data-t="img"></span></button>
     </div>
     <button class="btn red seq" id="bAgain"><svg class="bi" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg><span data-t="again"></span></button>
-    <button class="btn ghost seq" id="bTop" data-t="top"></button>
   </div>
 </main>
 <div class="reveal" id="reveal" hidden><div class="curtain l"></div><div class="curtain r"></div><div class="rv-title" id="rvTitle"></div></div>
@@ -467,7 +468,7 @@ body.party #stage .crowd{animation:cheer .35s ease-in-out infinite alternate}
 })();
 </script>
 <script src="data.js?v=3"></script>
-<script src="game.js?v=3"></script>
+<script src="game.js?v=4"></script>
 <script src="support.js?v=7" data-ja="学食" data-en="a campus lunch"></script>
 </body>
 </html>
