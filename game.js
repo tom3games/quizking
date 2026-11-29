@@ -516,6 +516,7 @@ function applyTexts() {
   document.documentElement.lang = lang;
   document.title = lang === 'ja' ? '大学生クイズ王' : 'College Quiz King';
   for (const el of document.querySelectorAll('[data-t]')) el.innerHTML = t(el.dataset.t);
+  $('#bHow').setAttribute('aria-label', t('how'));
   $('#bLang').textContent = lang === 'ja' ? 'EN' : 'JA';
   $('#bLang').setAttribute('aria-label', lang === 'ja' ? 'English' : '日本語');
   $('#bTop').setAttribute('aria-label', t('top')); $('#bPost').setAttribute('aria-label', t('post'));
