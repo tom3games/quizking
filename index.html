@@ -82,6 +82,7 @@ body.party #stage .crowd{animation:cheer .35s ease-in-out infinite alternate}
 .btn:disabled{opacity:.45;pointer-events:none}
 .row{display:flex;gap:10px;width:100%}
 .row>.btn{flex:1}
+.row>#bPost{flex:none;width:56px;padding:0}
 
 #bTop{position:absolute;top:max(10px,env(safe-area-inset-top));left:max(10px,env(safe-area-inset-left));z-index:40}
 #bTop svg{stroke:none}
@@ -431,9 +432,9 @@ body.party #stage .crowd{animation:cheer .35s ease-in-out infinite alternate}
     <p class="rcomment seq" id="rComment"></p>
     <div class="seq" id="rCard" style="width:100%"></div>
     <div class="row seq">
-      <button class="btn gold" id="bPost"><svg class="bi" viewBox="0 0 24 24"><path d="M5 4l14 16M19 4L5 20" stroke-width="2.6"/></svg><span data-t="post"></span></button>
+      <button class="btn red" id="bAgain"><svg class="bi" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg><span data-t="again"></span></button>
+      <button class="btn gold" id="bPost" aria-label="Xでポスト"><svg class="bi" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.3 4.7H5.5z"/></svg></button>
     </div>
-    <button class="btn red seq" id="bAgain"><svg class="bi" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg><span data-t="again"></span></button>
   </div>
 </main>
 <div class="reveal" id="reveal" hidden><div class="curtain l"></div><div class="curtain r"></div><div class="rv-title" id="rvTitle"></div></div>
@@ -468,7 +469,7 @@ body.party #stage .crowd{animation:cheer .35s ease-in-out infinite alternate}
 })();
 </script>
 <script src="data.js?v=3"></script>
-<script src="game.js?v=4"></script>
+<script src="game.js?v=5"></script>
 <script src="support.js?v=7" data-ja="学食" data-en="a campus lunch"></script>
 </body>
 </html>

@@ -223,15 +223,9 @@ await t('負けた大会のトーナメント表は最後まで埋まる', async
   const r = await p.evaluate(() => { const c = qk.S.cup; return { out: c.out, champ: !!c.champ, done: c.rounds.every(ms => ms.every(m => m.done)), rounds: c.rounds.length } })
   expect(r.rounds === 3 && r.done, JSON.stringify(r)); return r
 })
-await t('結果画像が 1200x630 で作れる', async () => {
-  const r = await p.evaluate(async () => {
-    const orig = URL.createObjectURL; let size = 0
-    const a = HTMLAnchorElement.prototype.click; HTMLAnchorElement.prototype.click = function () { window.__dl = this.download }
-    document.querySelector('#bImg').click(); await new Promise(r => setTimeout(r, 1500))
-    HTMLAnchorElement.prototype.click = a
-    return window.__dl
-  })
-  expect(r === 'quizking.png', 'dl ' + r); return r
+await t('結果に画像を保存ボタンが無く、タイトルへは家ボタン', async () => {
+  const r = await p.evaluate(() => ({ save: !!document.querySelector('#bImg'), home: !!document.querySelector('#bTop svg') }))
+  expect(!r.save && r.home, r); return r
 })
 await t('Xの投稿文に大学名・順位・ハッシュタグが入る', async () => {
   const r = await p.evaluate(() => { let u; const o = window.open; window.open = x => { u = x }; document.querySelector('#bPost').click(); window.open = o; return decodeURIComponent(u) })
@@ -319,13 +313,6 @@ await t('共有URLに2校の名前が入り、開くと入力済みで始まる'
 await t('イベント文は次の問題で消える', async () => {
   const r = await p.evaluate(() => { for (let i = 0; i < 400; i++) { const m = qk.simMatch(qk.makeUni('e' + i), qk.makeUni('f' + i), i); const k = m.log.findIndex(e => e.k === 'event'); if (k >= 0 && m.log.slice(k + 1).some(e => e.k === 'q')) return i } return -1 })
   expect(r >= 0, 'no sample'); return { sample: r }
-})
-await t('画像を保存は連打しても1回だけ動く', async () => {
-  const n = await p.evaluate(async () => {
-    let n = 0; const c = HTMLAnchorElement.prototype.click; HTMLAnchorElement.prototype.click = function () { n++ }
-    const b = document.querySelector('#bImg'); b.click(); b.click(); b.click(); await new Promise(r => setTimeout(r, 2000)); HTMLAnchorElement.prototype.click = c; return n
-  })
-  expect(n === 1, 'n ' + n)
 })
 // ---------- 境界の名前
 await t('記号・HTML・絵文字・最大長の名前でも崩れず、タグとして解釈されない', async () => {

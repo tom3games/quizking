@@ -518,7 +518,7 @@ function applyTexts() {
   for (const el of document.querySelectorAll('[data-t]')) el.innerHTML = t(el.dataset.t);
   $('#bLang').textContent = lang === 'ja' ? 'EN' : 'JA';
   $('#bLang').setAttribute('aria-label', lang === 'ja' ? 'English' : '日本語');
-  $('#bTop').setAttribute('aria-label', t('top'));
+  $('#bTop').setAttribute('aria-label', t('top')); $('#bPost').setAttribute('aria-label', t('post'));
   $('#bFastT').textContent = S.speed > 1 ? t('normal') : t('fast');
   renderRecord(); renderTitlePic();
   if (S.view === 'vEntry') setupEntry(S.mode, true);
