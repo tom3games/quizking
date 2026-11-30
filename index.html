@@ -82,7 +82,8 @@ body.party #stage .crowd{animation:cheer .35s ease-in-out infinite alternate}
 .btn:disabled{opacity:.45;pointer-events:none}
 .row{display:flex;gap:10px;width:100%}
 .row>.btn{flex:1}
-.row>#bPost{flex:none;width:56px;padding:0}
+.row>#bPost{flex:none;width:56px;padding:0;background:#000;color:#fff;box-shadow:0 6px 0 #3a3a3a}
+.row>#bPost:active{box-shadow:0 1px 0 #3a3a3a}
 
 #bTop{position:absolute;top:max(10px,env(safe-area-inset-top));left:max(10px,env(safe-area-inset-left));z-index:40}
 #bTop svg{stroke:none}
