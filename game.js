@@ -54,6 +54,52 @@ const L = {
     how4: '結果をXに貼って、友達の大学と比べる。',
     kw: { kindai: '近大マグロ', elite: '名門オーラ', med: '医学部っぽい', sport: '体育会', art: '芸術肌', tech: '理系の香り', potty: '下品', quiz: 'クイズ研', grad: '院生', online: '在宅', short: '名前が短い', long: '名前が長い' },
   },
+  ko: {
+    logoPre: '제1회 전 일본', logoMain: '대학생<br>퀴즈왕', logoSub: '결 정 전',
+    lead: '대학 이름만 넣으면 출전. 학력 점수도 능력도 이름으로 정해진다. 나머지는 빨리 누르기 퀴즈가 알아서 진행된다.',
+    modeCup: '대회 나가기', modeVs: '두 학교 대결', how: '게임 방법', back: '돌아가기', ok: '알겠어',
+    record: '최고 성적 {r} ({n})',
+    eTitleCup: '엔트리', eHintCup: '“대학교” 앞부분을 넣어 주세요. 실제로 없어도 돼요.',
+    eTitleVs: '두 학교 대결', eHintVs: '두 학교 이름을 넣어 주세요. 같은 조합이면 몇 번을 해도 같은 결과입니다.',
+    lab1: '대학 이름', lab1vs: '첫째 학교', lab2: '둘째 학교', ph1: '예: 고양이', ph2: '예: 강아지', suffix: '대학교', entry: '엔트리하기',
+    profPre: '선 수 명 감', goCup: '대회로', goVs: '대결 시작', dev: '학력 점수', good: '특기 분야',
+    stat: { kn: '지식', sp: '빨리 누르기', gu: '배짱', ya: '찍기', st: '체력' },
+    genre: { ri: '이과', bun: '문과', zatsu: '잡학', sp: '스포츠' },
+    bracketPre: '토 너 먼 트 표', rounds: ['1회전', '준결승', '결승'], fight: '대전으로', toResult: '결과 보기',
+    nextVs: '{r} 상대', eliminated: '{r}에서 탈락. 남은 경기는 이렇게 됐다.',
+    fast: '빨리 감기', normal: '보통 속도', skip: '건너뛰기', qn: '제{n}문', firstTo: '{n}문제 선취', mc: '사회·빨리눌러 타로',
+    rvTitle: '결과 발표!', stR2: '아깝다!', stR4: '잘 싸웠다', stR8: '괜찮아', stVs: '승자', entryNo: '엔트리 No.{n}',
+    mcIntro: '{a} 대 {b}! 먼저 {n}문제 맞힌 쪽이 올라갑니다.', mcRead: '문제.', mcBuzz: '{a}, 빨랐다!',
+    mcOk: '정답!', mcNg: '아쉽다!', mcChance: '{a}에게 기회!', mcNone: '아무도 안 누른다……', mcReveal: '정답은 “{x}”였습니다.',
+    mcWin: '{a}, 진출!', mcChamp: '우승은 {a}! 올해의 퀴즈왕이 정해졌습니다!', mcTie: '승부가 안 난다. 가위바위보로 정합니다.', mcTieWin: '{a}가 바위로 이겼습니다.',
+    mcReach: '{a}, 한 문제만 더 맞히면 진출!', mcFinal: '드디어 결승입니다.',
+    ev: {
+      sleep: '{a}, 밤샘 후라 자고 있다. 한동안 못 누른다.', yama: '{a}, 찍은 게 맞은 얼굴을 하고 있다.',
+      kanpe: '사회자가 큐카드를 떨어뜨렸다. 이 문제는 넘어갑니다.', cheer: '{a}의 응원단 도착. 누르는 게 빨라졌다.',
+      hunger: '{a}의 배에서 꼬르륵. 집중이 안 된다.', phone: '{a}의 폰이 울렸다. 민망해서 한 문제 못 누른다.',
+    },
+    laugh: '장내가 폭소하고 있다',
+    rank: { champ: '우승', r2: '준우승', r4: '4강', r8: '1회전 탈락', vs: '승리' },
+    rPreCup: '제1회 전 일본 대학생 퀴즈왕 결정전', rPreVs: '두 학교 대결',
+    cChampLow: '학력 점수 {d}로 전국 정상에. 이건 사건이다.', cChampHigh: '학력 점수 {d}, 무난하게 우승. 이름값을 했다.',
+    cR2: '조금만 더였는데. 내년에 여기서 다시 만나자.', cR4: '4강. 학식에서 자랑해도 된다.',
+    cR8High: '학력 점수 {d}여도 1회전에서 사라진다. 그게 퀴즈.', cR8Low: '1회전에서 졌다. 그래도 대학 이름은 전국에 퍼졌다.',
+    cVs: '{w}가 {s}로 {l}를 꺾었다.',
+    shareCup: '“{n}”로 전 일본 대학생 퀴즈왕 결정전에 나갔더니 {r}였다. 학력 점수 {d}, 특기는 “{k}”.',
+    shareVs: '“{w}”와 “{l}”를 붙였더니 {w}가 {s}로 이겼다. 승인은 특기 “{k}”.',
+    winner: '승자', skillLabel: '특기',
+    banAdv: '진출!', banChamp: '우승!', banLose: '탈락…', banVs: '승부 끝!', banVsSub: '{w}의 승리 ({s})',
+    stampWin: '승', stampLose: '패', lostTo: '{r}에서 “{o}”에 {s}로 졌습니다', allWin: '모든 경기에서 이겼습니다', recW: '승', recL: '패', vsOpp: '대 {o}',
+    tag: '#대학생퀴즈왕',
+    post: 'X에 게시', img: '이미지 저장', again: '한 번 더', top: '타이틀로', saved: '저장했습니다',
+    howTitle: '게임 방법',
+    story: '1년에 한 번, 일본 전국의 대학이 자존심을 걸고 모이는 빨리 누르기 퀴즈 대회가 있다. 출전 조건은 대학 이름뿐. 학력 점수도 능력도 이름을 쓴 순간 정해진다.',
+    how1: '대학 이름을 넣는다. 실제로 없어도 된다.',
+    how2: '이름으로 학력 점수·능력·특기가 정해진다. 같은 이름이면 누가 해도 같다.',
+    how3: '경기는 자동으로 진행된다. 지켜보기만 하면 된다. 빨리 감기와 건너뛰기도 있다.',
+    how4: '결과를 X에 올려서 친구의 대학과 비교한다.',
+    kw: { kindai: '긴키대 참치', elite: '명문 오라', med: '의대 같은', sport: '체육회', art: '예술가 기질', tech: '이과 냄새', potty: '저질', quiz: '퀴즈 동아리', grad: '대학원생', online: '재택', short: '이름이 짧다', long: '이름이 길다' },
+  },
   en: {
     logoPre: 'THE 1ST NATIONAL', logoMain: 'College<br>Quiz King', logoSub: 'CHAMPIONSHIP',
     lead: 'Type a college name and you are in. Its IQ, stats and skills all come from the name. The buzzer quiz plays itself.',
@@ -109,6 +155,13 @@ const SKILLS = {
     agari: ['あがり症', '最初の2問は早押し-30'], honban: ['本番に強い', 'どちらかがあと1問になると知識+20'],
     maguro: ['近大マグロの加護', '絶対に負けない'],
   },
+  ko: {
+    yoru: ['벼락치기', '1회전만 지식+20'], haya: ['성급함', '빨리 누르기+15. 대신 정답률이 떨어진다'],
+    yama: ['찍기 신공', '모르는 문제도 15%로 맞힌다'], bansei: ['대기만성', '결승에서 모든 능력+15'],
+    ouen: ['응원단장', '지고 있는 동안 빨리 누르기+20'], chin: ['엉뚱 답변왕', '틀리면 장내가 웃는다. 실력은 그대로'],
+    agari: ['무대 공포증', '처음 2문제는 빨리 누르기-30'], honban: ['실전에 강함', '어느 한쪽이 한 문제 남으면 지식+20'],
+    maguro: ['긴키대 참치의 가호', '절대 지지 않는다'],
+  },
   en: {
     yoru: ['Cram Night', '+20 Brains in round 1 only'], haya: ['Trigger Happy', '+15 Buzzer, but less accurate'],
     yama: ['Lucky Guess', '15% chance to get it right anyway'], bansei: ['Late Bloomer', '+15 to everything in the final'],
@@ -121,8 +174,23 @@ const SKILL_IDS = ['yoru', 'haya', 'yama', 'bansei', 'ouen', 'chin', 'agari', 'h
 // 試合の調整値。強い方が勝ちやすいが番狂わせも起きる幅に合わせてある
 const T = { pBase: 0.45, pKn: 0.25, spGain: 0.9, spRand: 1.3, maxQ: 60, cBase: 0.7, cKn: 0.0015 };
 
+// 言語: ?lang=ko などで固定して開ける（韓国語のリンクを人に渡す用）。無ければ保存値、無ければ端末の言語（2026-12-02 韓国語版）
+const LANGS = ['ja', 'en', 'ko'], LANG_LABEL = { ja: 'JA', en: 'EN', ko: '한국' };
+const devLang = () => (n => n.startsWith('ja') ? 'ja' : n.startsWith('ko') ? 'ko' : 'en')((navigator.language || 'ja').toLowerCase());
 let lang = 'ja';
-try { const s = localStorage.getItem('qk.lang'); lang = s || ((navigator.language || 'ja').toLowerCase().startsWith('ja') ? 'ja' : 'en') } catch (e) { lang = (navigator.language || 'ja').toLowerCase().startsWith('ja') ? 'ja' : 'en' }
+try { const q = (new URLSearchParams(location.search).get('lang') || '').slice(0, 2), s = localStorage.getItem('qk.lang'); lang = LANGS.includes(q) ? q : LANGS.includes(s) ? s : devLang() } catch (e) { lang = devLang() }
+const S3 = (ja, en, ko) => lang === 'ja' ? ja : lang === 'ko' ? ko : en;
+// 言語: ボタンで3つの一覧を開いて選ぶ。外を押すと閉じ、その1回は下に通さない（2026-12-02）
+const LANG_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" style="width:16px;height:16px;margin-right:4px;fill:none;stroke:currentColor;stroke-width:2;flex:none;vertical-align:middle"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>'
+function langMenu(open) { const m = document.getElementById('langMenu'), b = document.getElementById('bLang'); if (open) { const r = b.getBoundingClientRect(); m.style.top = Math.round(r.bottom + 6) + 'px'; m.style.right = Math.max(8, Math.round(innerWidth - r.right)) + 'px' } m.hidden = !open; b.setAttribute('aria-expanded', String(open)) }
+function langButton() { document.getElementById('bLang').innerHTML = LANG_ICON + LANG_LABEL[lang]; document.querySelectorAll('#langMenu [data-l]').forEach(b => b.setAttribute('aria-checked', String(b.dataset.l === lang))) }
+function bindLangMenu(pick) {
+  document.getElementById('bLang').addEventListener('click', e => { e.stopPropagation(); langMenu(document.getElementById('langMenu').hidden) })
+  document.querySelectorAll('#langMenu [data-l]').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); langMenu(false); pick(b.dataset.l) }))
+  const shut = e => { const m = document.getElementById('langMenu'); if (m.hidden || e.target.closest('#langMenu,#bLang')) return; if (e.type === 'click') langMenu(false); e.preventDefault(); e.stopPropagation() }
+  for (const ev of ['pointerdown', 'mousedown', 'touchstart', 'click']) document.addEventListener(ev, shut, { capture: true, passive: false })
+}
+
 const t = (k, v) => {
   let s = k.split('.').reduce((o, p) => o && o[p], L[lang]);
   if (s == null) s = k;
@@ -135,20 +203,20 @@ function hash(str) { let h = 2166136261 >>> 0; for (const ch of str) { h ^= ch.c
 function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let x = a; x = Math.imul(x ^ x >>> 15, x | 1); x ^= x + Math.imul(x ^ x >>> 7, x | 61); return ((x ^ x >>> 14) >>> 0) / 4294967296 } }
 const normName = s => String(s || '').normalize('NFKC').replace(/\s+/g, ' ').trim().slice(0, 24);
 // 入力欄は「〇〇」の部分だけ。末尾の「大学」は固定で付ける（打ってしまっても二重にしない）
-const stripSuffix = s => normName(s).replace(/\s*(大学|university)$/i, '').trim();
-const fullName = s => { const b = stripSuffix(s); return b ? normName(lang === 'ja' ? b + '大学' : b + ' University') : '' };
+const stripSuffix = s => normName(s).replace(/\s*(大学|university|대학교|대학)$/i, '').trim();
+const fullName = s => { const b = stripSuffix(s); return b ? normName(S3(b + '大学', b + ' University', b + '대학교')) : '' };
 
 // 名前に含まれる言葉で能力が少し動く。試したくなる仕掛け
 const KEYWORDS = [
-  [/東京大学|東大|京都大学|京大|ハーバード|harvard|oxford|オックスフォード|\bmit\b|stanford|スタンフォード|cambridge|ケンブリッジ/i, { kn: 25 }, 'elite'],
-  [/医|medical|medicine/i, { kn: 15 }, 'med'],
-  [/体育|スポーツ|sport|athlet/i, { sp: 20, st: 15, kn: -12 }, 'sport'],
-  [/芸術|美術|音楽|\bart|music/i, { ya: 15 }, 'art'],
-  [/工業|工科|理工|tech|engineer/i, { kn: 8 }, 'tech'],
-  [/うんこ|うんち|ちんこ|poop|butt/i, { ya: 30, kn: -20 }, 'potty'],
-  [/クイズ|quiz/i, { sp: 15 }, 'quiz'],
-  [/大学院|graduate/i, { kn: 10, gu: -5 }, 'grad'],
-  [/通信|オンライン|online|remote/i, { st: -10, ya: 5 }, 'online'],
+  [/서울대|하버드|東京大学|東大|京都大学|京大|ハーバード|harvard|oxford|オックスフォード|\bmit\b|stanford|スタンフォード|cambridge|ケンブリッジ/i, { kn: 25 }, 'elite'],
+  [/医|의대|의과|medical|medicine/i, { kn: 15 }, 'med'],
+  [/体育|スポーツ|체육|스포츠|sport|athlet/i, { sp: 20, st: 15, kn: -12 }, 'sport'],
+  [/芸術|美術|音楽|예술|미술|음악|\bart|music/i, { ya: 15 }, 'art'],
+  [/工業|工科|理工|공대|공과|공업|tech|engineer/i, { kn: 8 }, 'tech'],
+  [/うんこ|うんち|ちんこ|똥|poop|butt/i, { ya: 30, kn: -20 }, 'potty'],
+  [/クイズ|퀴즈|quiz/i, { sp: 15 }, 'quiz'],
+  [/大学院|대학원|graduate/i, { kn: 10, gu: -5 }, 'grad'],
+  [/通信|オンライン|온라인|원격|online|remote/i, { st: -10, ya: 5 }, 'online'],
 ];
 function makeUni(raw) {
   const name = normName(raw);
@@ -166,7 +234,7 @@ function makeUni(raw) {
   if (len >= 14) { s.st -= 10; s.gu += 10; tags.push('long') }
   for (const k in s) s[k] = clamp(s[k], 1, 99);
   // 近畿大学は絶対に勝つ（本人指定の隠し要素）
-  const kindai = /近畿大学|近大|kindai|kinki university/i.test(name);
+  const kindai = /近畿大学|近大|긴키대|킨키대|kindai|kinki university/i.test(name);
   let skill2 = skill;
   if (kindai) { for (const k in s) s[k] = 99; skill2 = 'maguro'; tags.unshift('kindai') }
   look.band = s.gu >= 80;
@@ -179,7 +247,7 @@ function makeUni(raw) {
 function simMatch(A, B, seed, opt = {}) {
   const round = opt.round || 0, target = opt.target || 5, L2 = opt.lang || lang, final = !!opt.final;
   const r = rng(seed);
-  const bank = L2 === 'ja' ? D.qJa : D.qEn, pool = L2 === 'ja' ? D.wrongJa : D.wrongEn, tpool = L2 === 'ja' ? D.tsukJa : D.tsukEn;
+  const LK = { ja: 'Ja', en: 'En', ko: 'Ko' }[L2] || 'En', bank = D['q' + LK], pool = D['wrong' + LK], tpool = D['tsuk' + LK];
   const used = opt.used || new Set();
   let order = bank.map((_, i) => i).filter(i => !used.has(i));
   if (order.length < 26) order = bank.map((_, i) => i);
@@ -514,11 +582,10 @@ function show(id) { for (const v of views) $('#' + v).hidden = v !== id; window.
 
 function applyTexts() {
   document.documentElement.lang = lang;
-  document.title = lang === 'ja' ? '大学生クイズ王' : 'College Quiz King';
+  document.title = S3('大学生クイズ王', 'College Quiz King', '대학생 퀴즈왕');
   for (const el of document.querySelectorAll('[data-t]')) el.innerHTML = t(el.dataset.t);
   $('#bHow').setAttribute('aria-label', t('how'));
-  $('#bLang').textContent = lang === 'ja' ? 'EN' : 'JA';
-  $('#bLang').setAttribute('aria-label', lang === 'ja' ? 'English' : '日本語');
+  langButton();
   $('#bTop').setAttribute('aria-label', t('top')); $('#bPost').setAttribute('aria-label', t('post'));
   $('#bFastT').textContent = S.speed > 1 ? t('normal') : t('fast');
   renderRecord(); renderTitlePic();
@@ -530,7 +597,7 @@ function renderRecord() {
   $('#tRecord').textContent = rec ? t('record', { r: t('rank.' + rec.rank), n: rec.name }) : '';
 }
 function renderTitlePic() {
-  const a = makeUni(lang === 'ja' ? 'タイトル大学' : 'Title U'), b = makeUni(lang === 'ja' ? 'となり大学' : 'Neighbor U');
+  const a = makeUni(S3('タイトル大学', 'Title U', '타이틀대학교')), b = makeUni(S3('となり大学', 'Neighbor U', '옆동네대학교'));
   // 回答席と同じ作り（大学の色の台・早押しランプ・得点表示）を小さく描く
   const desk = (x, u, on, sc) => `<g transform="translate(${x},0)">
       <g transform="translate(12,18) scale(.86)">${avatar(u.look, on ? 'shock' : 'think')}</g>
@@ -611,7 +678,7 @@ function spinDev() {
 // ---------- 大会
 function newCup(me) {
   const r = Math.random;
-  const pool = (lang === 'ja' ? D.rivalsJa : D.rivalsEn).filter(n => normName(n) !== me.name);
+  const pool = S3(D.rivalsJa, D.rivalsEn, D.rivalsKo).filter(n => normName(n) !== me.name);
   for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]] }
   const seats = [me, ...pool.slice(0, 7).map(makeUni)];
   for (let i = seats.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [seats[i], seats[j]] = [seats[j], seats[i]] }
@@ -743,7 +810,7 @@ async function playMatch(A, B, res, opt) {
           if (S.skip) break;
           $('#qText').textContent = chars.slice(0, c).join('') + (c < chars.length && c === stop ? '…' : '');
           if (c % 2 === 0) Snd.type();
-          await wait(lang === 'ja' ? 70 : 28);
+          await wait(lang === 'en' ? 28 : 70);
         }
         if (e.frac >= 1) await wait(500);
         break;
@@ -923,7 +990,7 @@ async function cardImage() {
   const g = x.createLinearGradient(0, 0, 0, 630); g.addColorStop(0, '#1c2463'); g.addColorStop(1, '#101538'); x.fillStyle = g; x.fillRect(0, 0, 1200, 630);
   x.fillStyle = 'rgba(255,236,170,.08)'; x.beginPath(); x.moveTo(150, 0); x.lineTo(420, 630); x.lineTo(0, 630); x.lineTo(0, 0); x.fill();
   const r = S.lastResult, u = r.vs ? r.w : r.u;
-  const disp = '"Dela Gothic One", sans-serif', body = '"Zen Maru Gothic", "Hiragino Sans", sans-serif';
+  const disp = '"Dela Gothic One", "Gothic A1", "Apple SD Gothic Neo", sans-serif', body = '"Zen Maru Gothic", "Gothic A1", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif';
   x.fillStyle = '#f2c230'; x.font = `900 30px ${body}`; x.fillText(r.vs ? t('rPreVs') : t('rPreCup'), 60, 80);
   const img = new Image();
   img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 110">${avatar(u.look, 'happy')}</svg>`);
@@ -1057,7 +1124,7 @@ function bind() {
     else { S.cup = newCup(S.me); buildRound(S.cup); show('vBracket'); renderBracket() }
   });
   on('#bTop', () => { show('vTitle'); renderRecord() });
-  on('#bLang', () => { lang = lang === 'ja' ? 'en' : 'ja'; try { localStorage.setItem('qk.lang', lang) } catch (e) {} applyTexts() });
+  bindLangMenu(l => { lang = l; try { localStorage.setItem('qk.lang', lang) } catch (e) {} applyTexts() });
   on('#bMute', () => {
     Snd.setMute(!Snd.muted); $('#icOn').hidden = Snd.muted; $('#icOff').hidden = !Snd.muted;
     try { localStorage.setItem('qk.mute', Snd.muted ? '1' : '0') } catch (e) {}
